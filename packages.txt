@@ -227,3 +227,16 @@ wavemon
 wireshark
 code
 gpg
+clang
+clang-22
+curl
+fastfetch
+firmware-iwlwifi
+htop
+inxi
+libclang-rt-22-dev
+lm-sensors
+stress-ng
+s-tui
+thermald
+wl-clipboard
