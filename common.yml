@@ -22,6 +22,10 @@
         creates: /usr/local/share/fonts/JetBrainsMonoNerd/JetBrainsMonoNerdFont-Regular.ttf
       notify: Refresh font cache
 
+    - name: Make fish the default shell
+      ansible.builtin.user:
+        name: "{{ lookup('env', 'USER') }}"
+        shell: /usr/bin/fish
   handlers:
     - name: Refresh font cache
       ansible.builtin.command: fc-cache -f
