@@ -26,6 +26,11 @@
       ansible.builtin.user:
         name: "{{ lookup('env', 'USER') }}"
         shell: /usr/bin/fish
+    
+    - name: Allow Syncthing
+      community.general.ufw:
+        rule: allow
+        name: syncthing
   handlers:
     - name: Refresh font cache
       ansible.builtin.command: fc-cache -f
